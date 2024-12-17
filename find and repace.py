@@ -1,4 +1,4 @@
-def find_and_replace(s,old,substring,new_substring)
+def find_and_replace(s,old,substring,new_substring):
     """find and replace a substring in a string"""
     return s.replace(old_substring,new_substring)
 user_string=input("enter a string:")
