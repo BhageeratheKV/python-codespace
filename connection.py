@@ -22,11 +22,11 @@ elif connection_type==3:
     if units<=100:
         bill=units*10
     elif units<=300:
-        bill=(100*10)+(units_100)*15
+        bill=(100*10)+(units-100)*15
     else:
-        bill=(100*10)+(200*15)+(units-300)*200
+        bill=(100*10)+(200*15)+(units-300)*20
 else:
     print("invalid choice!please restart the program")
     bill=None
 if bill is not None:
-    print(f"the electricity bill for {units}units is:₹{bill:.2f}")
+        print(f"the electricity bill for {units}unit is:₹{bill:.2f}")
