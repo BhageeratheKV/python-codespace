@@ -25,7 +25,7 @@ def manage_patient(action):
     elif action=='delete':
        patient_ID=input("enter patient ID to delete:")
        for p in patients:
-           if p['ID']==patient_id:
+           if p['ID']==patient_ID:
             patients.remove(p)
             print("\n patient deleted successfully:\n")
             return
@@ -47,5 +47,4 @@ def main():
             break
         else:
             print("/n invalid choice,please try again! \n")
-if__name__=="__main__":
     main()                   
