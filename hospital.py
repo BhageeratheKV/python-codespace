@@ -1,35 +1,31 @@
-patients=[]
+patient=[]
 def manage_patient(action):
     if action=='add':
-        patients.append({
-            'ID':input("enter patient ID:"),
-            'Name':input("enter patient Name:"),
-            'Age':input("enter patient Age:"),
-            'Disease':input("enter patient Disease:")})
+        patient.append({'ID':input("enter patient ID:"),'Name':input("enter patient Name:"),'Age':input("enter patient Age:"),'Disease':input("enter patient Disease:")})
         print("\n patient added successfully!\n")
-    elif action=='display')
+    elif action=='display':
         print("\n ---list of patient---")
-        if not patients:
+        if not patient:
             print("no patient in the system.\n")
         else:
-            for p in patients:
+            for p in patient:
                 print(f"ID:{p['ID']},Name:{p['Name']},Age:{p['Age']},Disease:{p['Disease']}")
-            print()
+                print()
     elif action=='search':
-        patient_ID=input("enter patient ID to search":)
-        for p in patients:
+        patient_ID=input("enter patient ID to search:")
+        for p in patient:
             if p['ID']==patient_ID:
                 print(f"\n ID:{p['ID']},Name:{p['Name']},Age:{p['Age']},Disease:{p['Disease']}\n")
                 return
         print('\n patient not found!\n')
     elif action=='delete':
        patient_ID=input("enter patient ID to delete:")
-       for p in patients:
+       for p in patient:
            if p['ID']==patient_ID:
-            patients.remove(p)
+            patient.remove(p)
             print("\n patient deleted successfully:\n")
             return
-    print("\n patient not found!\n")
+       print("\n patient not found!\n")
 def main():
     actions={'1':'add','2':'display','3':'search','4':'delete'}
     while True:
@@ -39,12 +35,13 @@ def main():
         print("3. Search patient")
         print("4. delete patient")
         print("5. Exit")
-        choice=input()
+        choice=input("enter your choice(1-5):")
         if choice in actions:
             manage_patient(actions[choice])
         elif choice=='5':
-            print("\n thank you for using the systen.Goodbye!\n")
+            print("\n thank you for using the system.Goodbye!\n")
             break
         else:
-            print("/n invalid choice,please try again! \n")
-    main()                   
+            print("\n invalid choice,please try again! \n")
+if __name__=='__main__':
+ main()                   
