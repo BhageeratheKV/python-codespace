@@ -8,29 +8,28 @@ def math_quiz_game():
     if guess == correct_answer:
         print("Correct! Well done.")
     else:
-        print(f"Oops! The correct answer is {correct_answer}.")
+        print(f"Oops! The correct answer is {correct_answer}")
 def color_guessing_game():
-    colors = ["red", "blue", "green", "yellow"]
-    chosen_color = random.choice(colors)
-    print(f"Guess the color from: {', '.join(colors)}")
-    guess = input("Your guess: ").lower()
-    if guess == chosen_color:
-        print("You guessed it right!")
+    color=["red","blue","green","yellow"]
+    chosen_color=random.choice(color)
+    print(f"guess the color from:{'.',join(color)}")
+    if guess==chosen_color:
+        print("you guessed it right!")
     else:
-        print(f"Oops! The correct color was {chosen_color}.")
+        print(f"oops! the correct color was{chosen_color}")
 def play_game():
-    print("1. Math Quiz Game")
-    print("2. Color Guessing Game")
-    choice = int(input("Pick a game (1 or 2): "))
-    if choice == 1:
+    print("1.math quiz game")
+    print("2.color gussing game")
+    choice=int(input("pick a game(1 or 2):"))
+    if choice==1:
         math_quiz_game()
-    elif choice == 2:
+    elif choice==2:
         color_guessing_game()
     else:
-        print("Invalid choice.")
-    again = input("Do you want to play again? (yes/no): ").lower()
-    if again == "yes":
-        play_game()
-    else:
-        print("Goodbye!")
+        print("invalid choice")
+        again=input("do you want to play again?(yes/no):").lower()
+        if again=="yes":
+            play_game()
+        else:
+            print("good bye!")
 play_game()
