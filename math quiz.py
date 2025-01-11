@@ -12,7 +12,8 @@ def math_quiz_game():
 def color_guessing_game():
     color=["red","blue","green","yellow"]
     chosen_color=random.choice(color)
-    print(f"guess the color from:{'.',join(color)}")
+    print(f"guess the color from:{','.join(color)}")
+    guess=input("your guess:").lower()
     if guess==chosen_color:
         print("you guessed it right!")
     else:
