@@ -1,0 +1,15 @@
+def sum_of_digits(num):
+    # If the number is negative, convert it to positive
+    num = abs(num)
+    
+    digit_sum = 0
+    while num > 0:
+        digit_sum += num % 10  # Add the last digit to sum
+        num = num // 10  # Remove the last digit
+    return digit_sum
+
+# Input from user
+num = int(input("Enter a number: "))
+
+# Calculating the sum of digits
+print(f"The sum of the digits of {num} is {sum_of_digits(num)}.")
