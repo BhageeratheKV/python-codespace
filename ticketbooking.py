@@ -24,18 +24,6 @@ train=TrainBooking("coimbatore","chennai",100,["sleeper","AC chair","AC sleeper"
 try:
     print("\n berths:\n 1.sleeper \n 2.AC chair \n 3.AC sleeper")
     berth_choice=int(input("choose berth:"))
-
-
-
-
-
-
-
-
-
-
-    .
-    
     print("\n times:\n 1.6.00am \n 2.2.00pm \n3.6.00pm \n4.10.00pm")
     time_choice=int(input("choose time:"))
     num_tickets=int(input("\n enter number of tickets:"))
