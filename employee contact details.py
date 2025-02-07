@@ -7,9 +7,9 @@ def save_contact():
     print("contact saved! you can view the formatted contact list in 'contacts.txt'.")
 def formate_and_save_contacts():
     try:
-        with open("contacts.txt","r")as file:
+        with open("C:\Users\TEMP.KCW.014\Documents\contacts.txt","r")as file:
             lines=file.readlines()
-        with open("contacts.txt","w")as file:
+        with open("C:\Users\TEMP.KCW.014\Documents\contacts.txt","w")as file:
             file.write(f"{'line':<5} {'name:<20'} {'phone no:<15'} {'email id:<25'}\n{'-'*65}\n")
             for i, line in enumerate(lines,1):
                 name, phone, email = line.strip().split(",")
@@ -18,12 +18,12 @@ def formate_and_save_contacts():
     except FileNotFoundError:
         print("contacts formatted and save a contact first")
 while True:
-     choice = input("\nEMPLOYEE CONTACT DETAILS ENTRY USING FILES\n\n 1.Save Contact\n 2.Formate and Save Contacts\n 3.Exit\n Enter choice:")
-     if choice =="1": 
+    choice = input("\nEMPLOYEE CONTACT DETAILS ENTRY USING FILES\n\n 1.Save Contact\n 2.Formate and Save Contacts\n 3.Exit\n Enter choice:")
+    if choice =="1": 
         save_contact()
-        elif choice =="2":
+    elif choice =="2":
         formate_and_save_contacts()
-        elif choice =="3":
-     break
-else:
-    print("invalid choice.try again!")               
+    elif choice =="3":
+        break
+    else:
+        print("invalid choice.try again!")               

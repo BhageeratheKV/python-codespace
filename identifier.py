@@ -10,4 +10,4 @@ def is_valid_identifier(s):
       if is_valid_identifier(user string):
       print(f"'{user_string}' is a valid python identifier.")
       else:
-      print(f"'{user_string}' is not a valid python identifier." )
+      print(f"'{user_string}' is not a valid python identifier.")
