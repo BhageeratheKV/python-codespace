@@ -1,5 +1,5 @@
-line  name:<20 phone no:<15 email id:<25
------------------------------------------------------------------
-1    ram                  1234567890     ram123@gmail.com        
-2    jas                  9876543210     jas123@gmail.com        
-3    abi                  5678943221     abi123@gmail.com        
+Line  Name                 Phone No        Email ID                 
+----------------------------------------------------------------------
+6     ram                   1234567890      ram@gmail.com           
+7     sobi                  9876543210      sobi@gmail.com          
+8     sobiram               6789054321      sobiram@gmail.com       
